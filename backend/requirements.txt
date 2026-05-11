@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic-settings
+yt-dlp
+opencv-python-headless
+youtube-transcript-api
+dashscope
+langchain-community
+langchain-core

@@ -1,0 +1,8 @@
+opencv-python
+ultralytics
+pika
+python-dotenv
+qdrant-client
+psycopg2-binary
+sqlalchemy
+sentence-transformers

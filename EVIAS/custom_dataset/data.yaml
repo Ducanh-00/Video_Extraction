@@ -1,0 +1,13 @@
+train: train/images
+val: train/images
+test: train/images
+
+nc: 1
+names: ['pedestrian']
+
+roboflow:
+  workspace: tran-duc-anh-acke9
+  project: evias-v1
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/tran-duc-anh-acke9/evias-v1/dataset/1
